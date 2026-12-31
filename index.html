@@ -617,7 +617,7 @@
     <h3 class="font-extrabold text-base mt-3 mb-1">Instagram</h3>
     <p class="text-sm" style="opacity:0.9">
         Building content calendars, reel concepts, and story series that keep a brand's
-        Instagram active and on-brand every week, from jewellery launches for multiple brands across the board.
+        Instagram active and on-brand every week, including jewellery launches for multiple brands.
     </p>
 </div>
 
@@ -905,9 +905,42 @@
                             <source src="ami/videos/av-3.mp4" type="video/mp4">
                         </video>
                     </div>
-                   
 
-                      
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as3.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as4.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as5.mp4" type="video/mp4">
+                        </video>
+                    </div>
+
+                    <div class="video-tile h-fit rounded-3xl overflow-hidden shadow-xl border border-[#d6e1d7] bg-white/80 backdrop-blur-sm hover:-translate-y-1 transition-all duration-300">
+                        <video controls preload="metadata" class="video-dynamic w-full block bg-black" style="aspect-ratio:9/16">
+                            <source src="ami/videos/as6.mp4" type="video/mp4">
+                        </video>
+                    </div>
 
  </div>
  </div>
@@ -1248,7 +1281,20 @@
         
 
 <div class="timeline-row">
-    <div class="timeline-date mb-1">2026-</div>
+    <div class="timeline-date mb-1">Nov 2026 – Present</div>
+    <h3 class="font-extrabold text-lg mb-1">Freelance Social Media Manager, Vedpadma (Vedic Astrologer)</h3>
+    <p class="text-md mb-2" style="color:#191a1a">
+        Managing Instagram and content for a Vedic astrology brand, from post creation to scheduling.
+    </p>
+    <ul class="list-disc pl-5 text-md space-y-1" style="color:#191a1a">
+        <li>Handle the Instagram page and create posts</li>
+        <li>Write captions and content</li>
+        <li>Plan and schedule posts</li>
+    </ul>
+</div>
+
+<div class="timeline-row">
+    <div class="timeline-date mb-1">Aug 2026 – Nov 2026</div>
     <h3 class="font-extrabold text-lg mb-1">Social Media Manager, Vrinda Health Trend</h3>
     <p class="text-md mb-2" style="color:#191a1a">
         Managing social media content for an Ayurveda-focused brand, creating engaging
@@ -1267,7 +1313,7 @@
 </div>
 
 <div class="timeline-row">
-    <div class="timeline-date mb-1">2026-</div>
+    <div class="timeline-date mb-1">Aug 2026 – Nov 2026</div>
     <h3 class="font-extrabold text-lg mb-1">Social Media Manager, Mere Acharya Ji</h3>
     <p class="text-md mb-2" style="color:#191a1a">
         Managed social media content for an astrology-focused brand, combining creative
@@ -1355,11 +1401,13 @@
         // Dynamically match each video tile's aspect ratio to its actual video dimensions
         // (some clips are 9:16, some 16:9, some square) once metadata loads.
         document.querySelectorAll('video.video-dynamic').forEach(function (v) {
-            v.addEventListener('loadedmetadata', function () {
+            function fit() {
                 if (v.videoWidth && v.videoHeight) {
                     v.style.aspectRatio = v.videoWidth + ' / ' + v.videoHeight;
                 }
-            });
+            }
+            v.addEventListener('loadedmetadata', fit);
+            fit(); // in case the metadata loaded before this script ran
         });
     </script>
 
